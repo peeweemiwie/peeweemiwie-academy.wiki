@@ -1,6 +1,6 @@
 # Peeweemiwie academy
 
-Instead of attending coding bootcamp, I decided to teach myself.
+Instead of attending one of coding bootcamps, I decided to teach myself.
 
 Here are some resource where I am going to use throughout this journey.
 
@@ -24,6 +24,9 @@ Functional Programming](https://www.freecodecamp.com/challenges/declare-javascri
 * [codewars](http://www.codewars.com/)
 
 * [coderbyte](https://coderbyte.com/)
+
+* thinkful: [node](https://www.thinkful.com/learn-node-for-free/)
+
 
 ***
 
