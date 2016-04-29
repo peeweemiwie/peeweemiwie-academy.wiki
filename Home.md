@@ -38,8 +38,8 @@ Functional Programming](https://www.freecodecamp.com/challenges/declare-javascri
 * jQuery
 
 **June:**
-* node.js
-* express.js
+* Node.js
+* Express.js
 
 **July:**
 * Angular.js
