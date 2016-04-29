@@ -4,22 +4,26 @@ Instead of attending coding bootcamp, I decided to teach myself.
 
 Here are some resource where I am going to use throughout this journey.
 
-Khanacademy: [algorithms](https://www.khanacademy.org/computing/computer-science/algorithms), [JS projects](https://www.khanacademy.org/computing/computer-programming)
+* Khanacademy: [algorithms](https://www.khanacademy.org/computing/computer-science/algorithms), [JS projects](https://www.khanacademy.org/computing/computer-programming)
 
-FreeCodeCamp: [Javascript](https://www.freecodecamp.com/challenges/selecting-from-many-options-with-switch-statements), [node](https://www.freecodecamp.com/challenges/start-a-nodejs-server), [OOP, 
+* FreeCodeCamp: [Javascript](https://www.freecodecamp.com/challenges/selecting-from-many-options-with-switch-statements), [node](https://www.freecodecamp.com/challenges/start-a-nodejs-server), [OOP, 
 Functional Programming](https://www.freecodecamp.com/challenges/declare-javascript-objects-as-variables)
 
-Codecademy: [javascript](https://www.codecademy.com/learn/javascript), [Angular.js](https://www.codecademy.com/learn/learn-angularjs), [Recursive](https://www.codecademy.com/courses/javascript-lesson-205/0/1)
+* Codecademy: [javascript](https://www.codecademy.com/learn/javascript), [Angular.js](https://www.codecademy.com/learn/learn-angularjs), [Recursive](https://www.codecademy.com/courses/javascript-lesson-205/0/1)
 
-Udemy: [node](https://www.udemy.com/understand-nodejs/)
+* Udemy: [node](https://www.udemy.com/understand-nodejs/)
 
-Nodeschool: http://nodeschool.io/
+* [Nodeschool](http://nodeschool.io/)
 
-Express.js: http://expressjs.com/
+* [Express.js](http://expressjs.com/)
 
-msdn: [recursive](https://msdn.microsoft.com/en-us/library/wwbyhkx4(v=vs.94).aspx)
+* msdn: [recursive](https://msdn.microsoft.com/en-us/library/wwbyhkx4(v=vs.94).aspx)
 
-facebook: [React.js](https://facebook.github.io/react/docs/tutorial.html), 
+* facebook: [React.js](https://facebook.github.io/react/docs/tutorial.html)
+
+* [codewars](http://www.codewars.com/)
+
+* [coderbyte](https://coderbyte.com/)
 
 ***
 
