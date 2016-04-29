@@ -45,6 +45,10 @@ Functional Programming](https://www.freecodecamp.com/challenges/declare-javascri
 * Angular.js
 * React.js
 
+**If I have time**
+* D3.js
+* Greensock.js
+
 ***
 
 ## Reading material
