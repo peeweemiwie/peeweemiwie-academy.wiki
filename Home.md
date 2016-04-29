@@ -24,16 +24,16 @@ Express.js: http://expressjs.com/
 
 **More details to come!**
 
-May:
+**May:**
 * Javascript
 * JSON + AJAX
 * jQuery
 
-June:
+**June:**
 * Angular.js
 * React.js
 
-July:
+**July:**
 * node.js
 * express.js
 
