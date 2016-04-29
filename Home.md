@@ -49,4 +49,8 @@ Functional Programming](https://www.freecodecamp.com/challenges/declare-javascri
 
 ## Reading material
 
+[js for cats](http://jsforcats.com)
+
 [eloquent javascript](http://eloquentjavascript.net/)
+
+[MVC Architecture](https://developer.chrome.com/apps/app_frameworks)
