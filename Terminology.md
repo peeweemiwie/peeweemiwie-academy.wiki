@@ -7,4 +7,4 @@ In short, each local scope can also see all the local scopes that contain it. Th
 
 ### Closure
 
-Being able to reference a specific instance of local variables in an enclosing function—is called closure. A function that “closes over” some local variables is called a closure. This behavior not only frees you from having to worry about lifetimes of variables but also allows for some creative use of function values.
+Being able to reference a specific instance of local variables in an enclosing function—is called _**closure**_. A function that “closes over” some local variables is called _**a closure**_. This behavior not only frees you from having to worry about lifetimes of variables but also allows for some creative use of function values.
